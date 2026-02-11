@@ -18,3 +18,9 @@ def test_first():
     driver = webdriver.Chrome()
     driver.get("https://rahulshettyacademy.com/")
     time.sleep(5)
+
+    @pytest.mark.smoke
+    def test_second():
+        driver = webdriver.Chrome()
+        driver.get("https://rahulshettyacademy.com/")
+        time.sleep(5)
